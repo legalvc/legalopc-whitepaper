@@ -171,6 +171,8 @@ The initial v0.3.1 document is a proposal for consultation. It does not create a
 
 # 3. From Professional Capability to Service-as-Software
 
+This chapter describes the experience-engineering and productisation logic that the LegalOPC standard is intended to reference. The steps are relevant to a Legal-sector Service-as-Software OPC, and may also be used by a law firm, in-house team or other institution adopting the standard. The productisation method does not, by itself, determine whether an organisation qualifies as an OPC.
+
 ## 3.1 AI-added service versus AI-native service
 
 An **AI-added service** is an existing service performed with AI assistance. The professional still receives the matter, works through it and delivers the output. AI makes parts of the process faster, but the underlying service may remain bespoke and dependent on professional hours.
@@ -363,13 +365,13 @@ A high automation rate is not automatically a good result. If it is achieved by 
 
 Every correction or exception may be valuable for product improvement, but customer data is not automatically training data. Feedback should only be reused where there is an appropriate legal basis, clear contractual permission where required, purpose limitation, data minimisation, confidentiality controls, access restrictions, retention rules and professional validation. De-identification does not always eliminate re-identification risk.
 
-# 7. Operating Forms of Legal-sector Service-as-Software OPCs
+# 7. Implementation and Operating Arrangements
 
-The LegalOPC standard is not a single corporate structure. A Legal-sector Service-as-Software OPC may implement the standard through different operating arrangements. These are business and delivery patterns, not separate LegalOPC professions or legal statuses.
+The LegalOPC standard may be implemented in different organisational settings. The following patterns distinguish adoption by an existing institution from a business established or operated as a Legal-sector Service-as-Software OPC. They are not separate LegalOPC professions or statutory legal statuses.
 
-## 7.1 Productised service within an existing entity
+## 7.1 Institutional implementation by an existing entity (not necessarily an OPC)
 
-A law firm, company, legal service provider or other existing entity may package a recurring legal-related service into a defined, AI-enabled workflow. The service may be operated as an internal business line or as a customer-facing offering. The existing entity remains responsible for its contracting, governance, professional obligations and risk arrangements.
+A law firm, company, legal service provider or other existing entity may adopt LegalOPC requirements and package a recurring legal-related service into a defined, AI-enabled workflow. The service may operate as an internal business line or as a customer-facing offering. The existing entity remains responsible for its contracting, governance, professional obligations and risk arrangements. **Adopting the LegalOPC standard does not, by itself, make the institution an OPC.**
 
 This pattern can be appropriate where the organisation already has customers, professional supervision, data controls and a contracting structure. It may also provide a controlled environment in which to test service scope, quality and repeatability before creating a separate product company.
 
@@ -575,6 +577,8 @@ That is the opportunity the LegalOPC open consensus process invites the legal pr
 **[9]** *Law of the People’s Republic of China on Lawyers*, including Articles 13, 25 and 28. English text: https://english.court.gov.cn/2015-08/17/c_761521_3.htm and https://english.court.gov.cn/2015-08/17/c_1170134_4.htm
 
 **[10]** LegalOPC White Paper repository, `legalvc/legalopc-whitepaper`: README, `docs/white-paper.html` v0.2.3, `governance/writing-guide.md`, `governance/charter.md` and `CONTRIBUTING.md`. https://github.com/legalvc/legalopc-whitepaper
+
+**[11]** LegalOPC White Paper v0.3.0 proposal, *Legal Service-as-Software: The Next Generation of Legal Production, Professional Capability and Delivery*, English discussion draft for Hong Kong publication, 23 December 2026. https://github.com/legalvc/legalopc-whitepaper/blob/draft/white-paper-v0.3.0-en/drafts/v0.3.0/white-paper-en.md
 
 ---
 
